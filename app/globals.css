@@ -78,40 +78,38 @@ body {
 }
 
 
-/* styles/globals.css */
 @media print {
   * {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
-  
+
   body * {
     visibility: hidden;
   }
+
   .printable-content,
   .printable-content * {
     visibility: visible;
   }
+
   .printable-content {
     position: absolute;
     left: 0;
     top: 0;
   }
+
   .printable-board {
     visibility: visible;
     page-break-inside: avoid;
   }
+
   .printable-cell {
     border: 1px solid #000 !important;
     visibility: visible;
   }
+
   .printable-cell-initial {
     background-color: #f0f0f0 !important;
-  }
-  button,
-  select,
-  h1,
-  form {
-    display: none !important;
   }
 }
